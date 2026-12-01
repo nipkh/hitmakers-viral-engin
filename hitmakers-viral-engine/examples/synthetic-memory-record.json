@@ -1,0 +1,22 @@
+{
+  "run_id": "synthetic-demo-001",
+  "synthetic": true,
+  "publishing_date": "2026-10-29",
+  "content_format": "reels",
+  "audience": "فرضی",
+  "distribution_context": "هیچ انتشار واقعی رخ نداده؛ داده صرفاً تست محاسبات است.",
+  "measurement_window": "synthetic 7-day",
+  "metrics": {
+    "reach": 100,
+    "shares": 5,
+    "impressions": 120,
+    "clicks": 6,
+    "conversions": 1
+  },
+  "finding": "داده ساختگی فقط برای تست نرخ‌هاست؛ یافته عملکردی ندارد.",
+  "causal_status": "descriptive",
+  "limitations": [
+    "ساختگی؛ نتیجه بازار نیست."
+  ],
+  "next_test": "جمع‌آوری داده واقعی با تعریف KPI قبل از انتشار."
+}

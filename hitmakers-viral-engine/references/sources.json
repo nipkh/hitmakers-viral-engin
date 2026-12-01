@@ -1,0 +1,88 @@
+[
+  {
+    "id": "S1",
+    "kind": "secondary_summary",
+    "title": "کتابچه تحلیلی هیت‌سازان",
+    "path": "C:/Users/Nima/Downloads/کتابچه تحلیلی هیت_سازان (Hit Makers).pdf",
+    "pages": 5,
+    "coverage": "all 5 pages extracted and visually reviewed",
+    "limits": "Unknown author; no edition, primary citations or verifiable quotations.",
+    "sha256": "6f91dacd2604553849577faa4294a533782e3ba86a52d6158efb57b874840404",
+    "bytes": 357804
+  },
+  {
+    "id": "S2",
+    "kind": "secondary_summary",
+    "title": "Hit Makers PDF — Bookey",
+    "path": "C:/Users/Nima/Desktop/Hit Makers PDF.pdf",
+    "pages": 193,
+    "coverage": "All pages text-extracted and inventoried; summary body PDF 8–74 reviewed, identity p2 and quote section p76 visually checked; Q&A and quizzes not used as independent evidence.",
+    "limits": "Written by Bookey on p2; summary TOC p6–7; truncated sections p22,34,44,57; purported original page numbers p76 onwards are unverified.",
+    "sha256": "8bb7347f41630b574c88cd024687bdb94b0862bc5dd58a39f8f8cb8f4ccc9a1c",
+    "bytes": 2481238
+  },
+  {
+    "id": "R1",
+    "kind": "supplementary_research",
+    "title": "Salganik, Dodds & Watts (2006), Experimental study of inequality and unpredictability in an artificial cultural market",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16469928/",
+    "doi": "10.1126/science.1121066",
+    "access": "abstract",
+    "checked": "2026-10-29",
+    "limits": "Artificial music market; not Persian Reels; no replication audit performed."
+  },
+  {
+    "id": "R2",
+    "kind": "author_commentary",
+    "title": "Derek Thompson (2026-04-09), How Zombie Flow Took Over Culture",
+    "url": "https://www.derekthompson.org/p/how-zombie-flow-took-over-culture",
+    "access": "author article, familiarity section",
+    "checked": "2026-10-29",
+    "limits": "Author interpretation, not experimental proof."
+  },
+  {
+    "id": "R3",
+    "kind": "supplementary_research",
+    "title": "Guess et al. (2023), Reshares on social media amplify political news but do not detectably affect beliefs or opinions",
+    "url": "https://doi.org/10.1126/science.add8424",
+    "access": "publisher indexed abstract; direct page returned 403",
+    "checked": "2026-10-29",
+    "limits": "US Facebook election context in 2020; no claim about 2026 ranking or Iranian commerce."
+  },
+  {
+    "id": "R4",
+    "kind": "bibliographic_only",
+    "title": "Montoya et al. (2017), A re-examination of the mere exposure effect",
+    "url": "https://supp.apa.org/psycarticles/supplemental/bul0000085/bul0000085_supp.html",
+    "doi": "10.1037/bul0000085",
+    "access": "publisher supplemental landing page only; article blocked",
+    "checked": "2026-10-29",
+    "limits": "Bibliography verified; full findings not audited and not used to upgrade evidence."
+  },
+  {
+    "id": "S3",
+    "kind": "original_book",
+    "title": "Hit Makers: The Science of Popularity in an Age of Distraction",
+    "author": "Derek Thompson",
+    "publisher": "Penguin Press",
+    "year": 2017,
+    "ebook_isbn": "9781101980347",
+    "path": "C:\\Users\\Nima\\Desktop\\Hit Makers - Derek Thompson.pdf",
+    "pages": 389,
+    "bytes": 6054231,
+    "sha256": "739a479e7dc259c42c125a629b329aeb99e88c3ff90690bb63185eba3e959772",
+    "identity_locations": "PDF 2 title image; PDF 4 copyright and ISBN; PDF 6–7 contents",
+    "coverage": "All pages extracted, inventoried and rendered; selected central passages audited for each chapter and all four interludes. Not an exhaustive sentence-by-sentence audit.",
+    "limits": "No external edition collation; historical evidence and book-reported studies are not independently replicated. Use PDF page numbers only."
+  },
+  {
+    "id": "R5",
+    "kind": "supplementary_research",
+    "title": "Goel, Anderson, Hofman & Watts, The Structural Virality of Online Diffusion",
+    "url": "https://www.microsoft.com/en-us/research/publication/the-structural-virality-of-online-diffusion/",
+    "doi": "10.1287/mnsc.2015.2158",
+    "checked": "2026-10-29",
+    "access": "Research institution abstract; opening of author-hosted paper",
+    "limits": "Historical Twitter diffusion; not a current ranking specification or causal intervention."
+  }
+]

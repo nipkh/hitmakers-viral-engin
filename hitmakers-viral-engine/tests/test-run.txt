@@ -1,0 +1,22 @@
+test_bad_date_rejected (__main__.ContractTests.test_bad_date_rejected) ... ok
+test_book_locator_required (__main__.ContractTests.test_book_locator_required) ... ok
+test_duplicate_and_missing_ids (__main__.ContractTests.test_duplicate_and_missing_ids) ... ok
+test_empty_topic_rejected (__main__.ContractTests.test_empty_topic_rejected) ... ok
+test_evidence_schema (__main__.ContractTests.test_evidence_schema) ... ok
+test_false_book_attribution (__main__.ContractTests.test_false_book_attribution) ... ok
+test_false_primary_status (__main__.ContractTests.test_false_primary_status) ... ok
+test_five_generation_scenarios (__main__.ContractTests.test_five_generation_scenarios) ... ok
+test_five_input_scenarios (__main__.ContractTests.test_five_input_scenarios) ... ok
+test_learning_idempotency_collision_and_separation (__main__.ContractTests.test_learning_idempotency_collision_and_separation) ... ok
+test_primary_inventory (__main__.ContractTests.test_primary_inventory) ... ok
+test_rates_missing_zero_and_known (__main__.ContractTests.test_rates_missing_zero_and_known) ... ok
+test_rates_with_optional_retention_and_follower_decline (__main__.ContractTests.test_rates_with_optional_retention_and_follower_decline) ... ok
+test_schema_integrity (__main__.ContractTests.test_schema_integrity) ... ok
+test_score_bad_values_and_weights (__main__.ContractTests.test_score_bad_values_and_weights) ... ok
+test_score_bounds_and_missing (__main__.ContractTests.test_score_bounds_and_missing) ... ok
+test_unknown_evidence (__main__.ContractTests.test_unknown_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.924s
+
+OK

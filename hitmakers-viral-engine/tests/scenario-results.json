@@ -1,0 +1,57 @@
+[
+  {
+    "scenario": "b2b-service-content",
+    "input_exit_code": 0,
+    "output_exit_code": 0,
+    "output": "{\"valid\": true}",
+    "ideas": 10,
+    "hooks": 5,
+    "source_status": "partial_primary",
+    "synthetic": true,
+    "kind": "CLI contract validation of authored fixture; no fresh independent model run or audience experiment"
+  },
+  {
+    "scenario": "commercial-content",
+    "input_exit_code": 0,
+    "output_exit_code": 0,
+    "output": "{\"valid\": true}",
+    "ideas": 10,
+    "hooks": 5,
+    "source_status": "partial_primary",
+    "synthetic": true,
+    "kind": "CLI contract validation of authored fixture; no fresh independent model run or audience experiment"
+  },
+  {
+    "scenario": "educational-content",
+    "input_exit_code": 0,
+    "output_exit_code": 0,
+    "output": "{\"valid\": true}",
+    "ideas": 10,
+    "hooks": 5,
+    "source_status": "partial_primary",
+    "synthetic": true,
+    "kind": "CLI contract validation of authored fixture; no fresh independent model run or audience experiment"
+  },
+  {
+    "scenario": "entertainment-content",
+    "input_exit_code": 0,
+    "output_exit_code": 0,
+    "output": "{\"valid\": true}",
+    "ideas": 10,
+    "hooks": 5,
+    "source_status": "partial_primary",
+    "synthetic": true,
+    "kind": "CLI contract validation of authored fixture; no fresh independent model run or audience experiment"
+  },
+  {
+    "scenario": "personal-brand-content",
+    "input_exit_code": 0,
+    "output_exit_code": 0,
+    "output": "{\"valid\": true}",
+    "ideas": 10,
+    "hooks": 5,
+    "source_status": "partial_primary",
+    "synthetic": true,
+    "kind": "CLI contract validation of authored fixture; no fresh independent model run or audience experiment"
+  }
+]

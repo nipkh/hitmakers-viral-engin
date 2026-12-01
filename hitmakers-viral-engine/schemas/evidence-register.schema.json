@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "concept_id",
+      "source_id",
+      "origin",
+      "source_location",
+      "original_claim_paraphrased",
+      "limitations"
+    ],
+    "properties": {
+      "concept_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "origin": {
+        "enum": [
+          "book_verified",
+          "secondary_summary",
+          "supplementary_research",
+          "author_commentary",
+          "design_hypothesis",
+          "user_data"
+        ]
+      },
+      "source_location": {
+        "type": "string",
+        "minLength": 1
+      },
+      "original_claim_paraphrased": {
+        "type": "string",
+        "minLength": 1
+      },
+      "limitations": {
+        "type": "string",
+        "minLength": 1
+      },
+      "audited_pdf_pages": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 389
+        }
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "origin": {
+              "const": "book_verified"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "audited_pdf_pages",
+            "verification_scope",
+            "confidence_level",
+            "original_book_location"
+          ]
+        }
+      }
+    ]
+  }
+}

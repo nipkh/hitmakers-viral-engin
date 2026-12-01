@@ -1,0 +1,146 @@
+{
+  "source_id": "S3",
+  "sha256": "739a479e7dc259c42c125a629b329aeb99e88c3ff90690bb63185eba3e959772",
+  "pdf_pages": 389,
+  "status": "partial_primary",
+  "all_pages_text_inventoried": true,
+  "all_pages_rendered": true,
+  "close_read_every_sentence": false,
+  "external_edition_collation": false,
+  "sections": [
+    {
+      "id": "INTRO",
+      "start": 8,
+      "end": 21
+    },
+    {
+      "id": "PART-I",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "id": "CH01",
+      "start": 23,
+      "end": 46
+    },
+    {
+      "id": "CH02",
+      "start": 47,
+      "end": 71
+    },
+    {
+      "id": "CH03",
+      "start": 72,
+      "end": 92
+    },
+    {
+      "id": "IN01",
+      "start": 93,
+      "end": 97
+    },
+    {
+      "id": "CH04",
+      "start": 98,
+      "end": 112
+    },
+    {
+      "id": "CH05",
+      "start": 113,
+      "end": 125
+    },
+    {
+      "id": "CH06",
+      "start": 126,
+      "end": 143
+    },
+    {
+      "id": "IN02",
+      "start": 144,
+      "end": 150
+    },
+    {
+      "id": "PART-II",
+      "start": 151,
+      "end": 151
+    },
+    {
+      "id": "CH07",
+      "start": 152,
+      "end": 170
+    },
+    {
+      "id": "CH08",
+      "start": 171,
+      "end": 192
+    },
+    {
+      "id": "CH09",
+      "start": 193,
+      "end": 206
+    },
+    {
+      "id": "IN03",
+      "start": 207,
+      "end": 213
+    },
+    {
+      "id": "CH10",
+      "start": 214,
+      "end": 233
+    },
+    {
+      "id": "CH11",
+      "start": 234,
+      "end": 253
+    },
+    {
+      "id": "IN04",
+      "start": 254,
+      "end": 258
+    },
+    {
+      "id": "CH12",
+      "start": 259,
+      "end": 282
+    },
+    {
+      "id": "ACK",
+      "start": 283,
+      "end": 283
+    },
+    {
+      "id": "NOTES",
+      "start": 284,
+      "end": 307
+    },
+    {
+      "id": "INDEX",
+      "start": 308,
+      "end": 327
+    },
+    {
+      "id": "PROMO",
+      "start": 328,
+      "end": 328
+    },
+    {
+      "id": "LINKED-NOTES",
+      "start": 329,
+      "end": 389
+    }
+  ],
+  "visual_spot_checks": [
+    2,
+    3,
+    4,
+    175,
+    389
+  ],
+  "limits": [
+    "No independent publisher copy for page-by-page collation",
+    "PDF locators are not print-page numbers",
+    "Stored extraction has zero U+FFFD; terminal display may substitute glyphs; verify images for exact quotations",
+    "Chapter-level claim audit; not exhaustive factual or replication audit"
+  ],
+  "linked_note_sequence_complete": true
+}
